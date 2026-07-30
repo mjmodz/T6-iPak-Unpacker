@@ -50,34 +50,6 @@ exported_files\<archive name>\
 - GreenLight exports include `manifest.csv` with detected dimensions, format, mip count, and confidence.
 - Supported GreenLight layouts include streamed mip chunks and multi-mip chunks followed by packed mip tails.
 
-## Project Structure
-
-```text
-src\
-├── app\
-│   └── main.cpp
-├── formats\
-│   ├── pc_ipak.cpp
-│   ├── pc_ipak.hpp
-│   ├── xbox_ipak.cpp
-│   ├── xbox_ipak.hpp
-│   ├── greenlight_ipak.cpp
-│   └── greenlight_ipak.hpp
-└── names\
-    ├── image_names.cpp
-    └── image_names.hpp
-
-iPak_Utils\
-├── image_names.csv
-└── *.tilk
-
-resources\
-└── app.ico
-
-third_party\
-└── minilzo\
-```
-
 ## Building
 
 Run:
@@ -86,7 +58,7 @@ Run:
 build_windows.bat
 ```
 
-CMake is not required. The builder supports:
+The builder supports:
 
 - Visual Studio 2022 Build Tools with Desktop development with C++
 - MinGW-w64 with C++20 support
